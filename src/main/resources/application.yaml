@@ -6,7 +6,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/dilmikavishka/Book-Rental-System-Configuration.git
+          uri: https://github.com/dilmikavishka/Book-Rental-configurations.git
           search-paths: platform,services
         native:
           search-locations:
